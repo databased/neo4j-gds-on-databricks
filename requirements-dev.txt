@@ -1,0 +1,5 @@
+# Local dev only — the Spark Connector is cluster-side (Maven) and cannot be pip-installed.
+graphdatascience>=1.10
+neo4j>=5.0
+pandas>=2.0
+matplotlib>=3.7
