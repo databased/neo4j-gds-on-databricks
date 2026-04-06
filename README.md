@@ -1,7 +1,8 @@
 # Neo4j GDS on Azure Databricks
 
-> As of early 2026, no public example existed of Neo4j Graph Data Science (GDS) running
-> on a Databricks cluster. This notebook is that example.
+> In early 2026, I needed a runnable example of Neo4j Graph Data Science (GDS) integrated
+> with a Databricks cluster. I checked public repositories and didn't find one. So I built it.
+> This notebook is that example. If you find others, please share.
 
 **Audience:** Databricks engineers who want to run graph algorithms over data already in
 Delta Lake or accessible via Spark — without exporting it first.
